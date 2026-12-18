@@ -78,7 +78,7 @@ Upload `after.png`
 * Undo/Rollback Log button
 * Duplicate File Detection
 * Smart File Categorization
-
+* Automatic File Backup & Recovery
 
 
 
